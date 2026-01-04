@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Dz50ausfBbwpmoK9qFueA9qDgOmZaLSP1gIPSzyW2ys=",
+  "Source": "paymentapi",
+  "BasePath": "_content/paymentapi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
